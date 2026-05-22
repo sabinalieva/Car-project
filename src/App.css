@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+    /* Existing */
+    --color-primary: #2b8cee;
+    --color-background-dark: #101922;
+    --color-background-light: #f6f7f8;
+
+    /* Added from colors object (non-commented) */
+    --color-background-primary: #FFFFFF;
+    --color-surface-secondary: #F5F5F5;
+
+    --color-accent-blue: #0066CC;
+    --color-text-charcoal: #333333;
+    --color-border-lightgray: #DDDDDD;
+
+    /* Status colors */
+    --color-status-green: #4CAF50;
+    --color-status-amber: #FFC107;
+    --color-status-gray: #9E9E9E;
+
+    --color-surface-dark: #1a2632;
+    --color-surface-light: #ffffff;
+}
+
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: #2b8cee;
+}
